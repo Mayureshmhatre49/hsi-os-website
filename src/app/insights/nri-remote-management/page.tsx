@@ -79,7 +79,7 @@ export default async function BlogNriRemoteManagementPage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4">Guide · NRI Series · 5 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               Remote Interior Project Management:{' '}
@@ -89,7 +89,7 @@ export default async function BlogNriRemoteManagementPage() {
               The fundamental difference between hoping your contractor performs and controlling
               your execution from abroad.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

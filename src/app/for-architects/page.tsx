@@ -75,13 +75,14 @@ export default async function ForArchitectsPage() {
             fill
             className="object-cover"
             priority
+            fetchPriority="high"
             quality={85}
             sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal-900/92 via-charcoal-800/50 to-charcoal-900/25" />
         </div>
         <div className="container-luxury relative z-10">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-2xl">
               <div className="section-label text-sandstone-400">For Architects &amp; Designers</div>
               <h1 className="font-serif text-display-xl text-white mb-4">
@@ -105,7 +106,7 @@ export default async function ForArchitectsPage() {
                 <Link href="/for-bim-managers" className="font-semibold text-sandstone-300 underline underline-offset-2 hover:text-white">See HSIOS™ for BIM managers →</Link>
               </p>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

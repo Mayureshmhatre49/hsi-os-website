@@ -96,6 +96,7 @@ function HeroSection() {
           fill
           className="object-cover"
           priority
+          fetchPriority="high"
           sizes="100vw"
           quality={90}
         />
@@ -105,23 +106,23 @@ function HeroSection() {
 
       <div className="relative z-10 container-luxury pb-24 lg:pb-20 pt-40 sm:pt-48 lg:pt-56 w-full">
         <div className="max-w-3xl">
-          <div className="flex items-center gap-3 mb-6 animate-fade-up">
+          <div className="flex items-center gap-3 mb-6">
             <div className="w-7 h-px bg-sandstone-400 flex-shrink-0" />
             <span className="text-[11px] sm:text-xs font-semibold tracking-[0.16em] uppercase text-sandstone-300 leading-snug">
               Luxury Villa Interiors · Alibag
             </span>
           </div>
 
-          <h1 className="font-serif text-display-xl text-white leading-[1.05] mb-5 animate-fade-up [animation-delay:100ms]">
+          <h1 className="font-serif text-display-xl text-white leading-[1.05] mb-5">
             Luxury villa interiors, delivered exactly as designed.
           </h1>
 
-          <p className="text-lg text-white/85 font-sans leading-relaxed max-w-xl mb-3 animate-fade-up [animation-delay:220ms] border-l-2 border-sandstone-400 pl-4">
+          <p className="text-lg text-white/85 font-sans leading-relaxed max-w-xl mb-3 border-l-2 border-sandstone-400 pl-4">
             Complete interior execution for villas and second homes. Every rupee, decision and
             site day is visible to you — even from Mumbai or abroad.
           </p>
 
-          <p className="text-sm text-sandstone-400/80 font-sans mb-10 pl-4 animate-fade-up [animation-delay:260ms] leading-relaxed">
+          <p className="text-sm text-sandstone-400/80 font-sans mb-10 pl-4 leading-relaxed">
             <Link href="/alibag-villa-interiors" className="hover:text-sandstone-300 underline-offset-4 hover:underline">Alibag</Link>
             {' · Konkan Coast · '}
             <Link href="/mumbai-luxury-interiors" className="hover:text-sandstone-300 underline-offset-4 hover:underline">Mumbai owners</Link>
@@ -129,7 +130,7 @@ function HeroSection() {
             <Link href="/nri-home-interior-management" className="hover:text-sandstone-300 underline-offset-4 hover:underline">NRI projects</Link>
           </p>
 
-          <div className="flex flex-wrap items-center gap-4 animate-fade-up [animation-delay:320ms]">
+          <div className="flex flex-wrap items-center gap-4">
             <Link href="/contact" className="btn btn-bronze text-base px-8 py-4">
               Book a Consultation
             </Link>

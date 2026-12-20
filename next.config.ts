@@ -60,6 +60,11 @@ const nextConfig: NextConfig = {
     ],
   },
 
+  // Next 15 streams <title>, description, canonical and OG tags into <body>
+  // for any user agent it doesn't list as "HTML-limited" — including Googlebot.
+  // Match every UA so these tags are always in the initial <head>.
+  htmlLimitedBots: /.*/,
+
   experimental: {
     optimizePackageImports: ['framer-motion', 'lucide-react'],
   },

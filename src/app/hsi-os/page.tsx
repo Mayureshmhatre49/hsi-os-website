@@ -188,7 +188,7 @@ export default function HSIOSPage() {
       <section className="relative py-32 bg-charcoal-800 overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-sandstone-600/10 rounded-full blur-3xl pointer-events-none" />
         <div className="container-luxury relative z-10 max-w-3xl">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400">The HSIOS™ Platform</div>
             <h1 className="font-serif text-display-xl text-white leading-[1.08] mb-6">
               The operating system behind{' '}
@@ -204,7 +204,7 @@ export default function HSIOSPage() {
               <Link href="/contact" className="btn btn-bronze">Request a Demo</Link>
               <a href="#how-it-works" className="btn btn-outline-white">See how it works</a>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

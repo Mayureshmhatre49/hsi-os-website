@@ -131,13 +131,14 @@ export default async function AlibagVillaInteriorsPage() {
             fill
             className="object-cover"
             priority
+            fetchPriority="high"
             quality={85}
             sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal-900/95 via-charcoal-800/50 to-charcoal-900/20" />
         </div>
         <div className="container-luxury relative z-10">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-3xl">
               <div className="section-label text-sandstone-400">Alibag · Alibaug · Raigad Coast</div>
               <h1 className="font-serif text-display-xl text-white mb-6">
@@ -167,7 +168,7 @@ export default async function AlibagVillaInteriorsPage() {
                 </Link>
               </div>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

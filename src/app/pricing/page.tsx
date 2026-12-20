@@ -207,7 +207,7 @@ export default async function PricingPage() {
       >
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-bronze-700/10 rounded-full blur-3xl pointer-events-none" />
         <div className="container-luxury relative z-10">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-3xl">
               <div className="section-label text-sandstone-400">Pricing</div>
               <h1 className="font-serif text-display-xl text-white mb-4">
@@ -227,7 +227,7 @@ export default async function PricingPage() {
                 <Link href="/how-it-works" className="btn btn-outline-white">See How It Works</Link>
               </div>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

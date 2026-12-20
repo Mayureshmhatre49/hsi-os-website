@@ -50,7 +50,8 @@ export function middleware(request: NextRequest) {
     "style-src 'self' 'unsafe-inline'",
     "font-src 'self' data:",
     "img-src 'self' data: blob: https://hestiavillas.in https://www.hsios.in https://www.facebook.com https://i.ytimg.com https://img.youtube.com",
-    "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com https://connect.facebook.net",
+    // Meta Conversions API Gateway endpoints configured for the pixel in Events Manager.
+    "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com https://connect.facebook.net https://c0-6fa785b9720f4f63a070b585fe6b7723.ecs.us-east-2.on.aws https://vwdb33u4tj1q.cloud.run",
     "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com",
     "frame-ancestors 'none'",
     "form-action 'self'",

@@ -82,7 +82,7 @@ export default async function BlogAlibagVillaGuidePage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4">Guide · Alibag Series · 12 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               The Complete Guide to Villa Interior Design in{' '}
@@ -93,7 +93,7 @@ export default async function BlogAlibagVillaGuidePage() {
               project — and how to execute it without budget surprises, monsoon disasters, or
               vendor chaos.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

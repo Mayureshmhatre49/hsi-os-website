@@ -135,13 +135,14 @@ export default async function CasaFrangipaniPage() {
             fill
             className="object-cover"
             priority
+            fetchPriority="high"
             sizes="100vw"
             quality={90}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal-900/95 via-charcoal-800/50 to-charcoal-900/15" />
         </div>
         <div className="container-luxury relative z-10">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-3xl">
               <nav aria-label="Breadcrumb" className="mb-6 text-xs text-warmgray-300">
                 <Link href="/projects" className="text-sandstone-300 hover:text-white">Projects</Link>
@@ -169,7 +170,7 @@ export default async function CasaFrangipaniPage() {
                 </a>
               </div>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

@@ -96,7 +96,7 @@ export default function MumbaiApartmentRenovationPage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4 justify-center">Guide · Mumbai · 7 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               Renovating a Mumbai Apartment:{' '}
@@ -106,7 +106,7 @@ export default function MumbaiApartmentRenovationPage() {
               Before a single tile comes up, your housing society has a say. Here is what it will
               ask for — and how to plan your renovation so approvals never stall the work.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

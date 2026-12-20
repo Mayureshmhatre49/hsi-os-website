@@ -79,7 +79,7 @@ export default async function BlogNriTrackingProgressPage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4">Insights · NRI Series · 4 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               How to Track Your India Villa Interior{' '}
@@ -88,7 +88,7 @@ export default async function BlogNriTrackingProgressPage() {
             <p className="text-xl text-warmgray-300">
               Moving beyond grainy WhatsApp updates to real-time, data-driven execution intelligence.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

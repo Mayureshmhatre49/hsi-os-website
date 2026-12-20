@@ -89,7 +89,7 @@ export default function ContactPage() {
       {/* ── HERO ─────────────────────────────────────────────── */}
       <section className="pt-32 pb-20 md:pt-40 md:pb-28 bg-charcoal-900 relative overflow-hidden">
         <div className="container-luxury grid lg:grid-cols-[1.15fr_1fr] gap-12 lg:gap-16 items-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400">Contact</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               Talk to the team that will{' '}
@@ -124,9 +124,9 @@ export default function ContactPage() {
               <Clock size={14} className="mt-[3px] flex-shrink-0" aria-hidden="true" />
               {HOURS} · WhatsApp and video calls outside these hours for NRI clients
             </p>
-          </RevealOnScroll>
+          </div>
 
-          <RevealOnScroll delay={0.1}>
+          <div>
             <div className="rounded-3xl bg-white/5 border border-white/10 p-8">
               <div className="text-xs font-bold tracking-widest uppercase text-sandstone-400 mb-4">
                 Helpful to send in your first message
@@ -145,7 +145,7 @@ export default function ContactPage() {
                 Not ready to share details? A simple &ldquo;hello&rdquo; is fine — we&apos;ll ask the right questions.
               </p>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

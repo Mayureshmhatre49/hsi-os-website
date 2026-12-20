@@ -156,7 +156,7 @@ export default async function DesignerVsExecutionFirmPage() {
       {/* ── HERO ── */}
       <section className="section-py bg-charcoal-800 pt-40">
         <div className="container-luxury max-w-3xl">
-          <RevealOnScroll>
+          <div>
             <nav aria-label="Breadcrumb" className="mb-6 text-xs text-warmgray-400">
               <Link href="/insights" className="text-sandstone-300 hover:text-white">Insights</Link>
               <span className="mx-2 text-warmgray-500">/</span>
@@ -172,7 +172,7 @@ export default async function DesignerVsExecutionFirmPage() {
               what was built. This is a working guide to the difference between an interior designer
               and an execution firm, when you need each, and why premium homeowners hire both.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

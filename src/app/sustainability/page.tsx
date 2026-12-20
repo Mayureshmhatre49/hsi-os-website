@@ -184,6 +184,7 @@ export default function SustainabilityPage() {
             alt="Poolside living at a Hestia villa, Alibag"
             fill
             priority
+            fetchPriority="high"
             className="object-cover"
             sizes="100vw"
           />
@@ -200,7 +201,7 @@ export default function SustainabilityPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal-900/60 via-transparent to-transparent" />
         </div>
         <div className="container-luxury relative z-10 py-32">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-2xl">
               <div className="section-label text-sandstone-400">Sustainability</div>
               <h1 className="font-serif text-display-xl text-white mt-3 mb-6 leading-tight">
@@ -222,7 +223,7 @@ export default function SustainabilityPage() {
                 <Link href="/for-sustainability-experts" className="font-semibold text-sandstone-300 underline underline-offset-2 hover:text-white">See HSIOS™ for sustainability experts →</Link>
               </p>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

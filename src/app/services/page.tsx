@@ -46,7 +46,7 @@ export default function ServicesPage() {
       {/* ── HERO / INTRO ─────────────────────────────────────── */}
       <section className="section-py bg-ivory-100">
         <div className="container-luxury max-w-3xl">
-          <RevealOnScroll>
+          <div>
             <div className="section-label">Services</div>
             <h1 className="font-serif text-display-lg text-charcoal-800 mb-6">
               Complete interior execution.{' '}
@@ -62,7 +62,7 @@ export default function ServicesPage() {
               <Link href="/contact" className="btn btn-bronze">Book a Consultation</Link>
               <Link href="/projects" className="btn btn-outline-dark">See Our Projects</Link>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

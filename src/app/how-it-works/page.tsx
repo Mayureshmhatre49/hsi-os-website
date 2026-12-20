@@ -95,7 +95,7 @@ export default async function HowItWorksPage() {
       {/* ── HERO ──────────────────────────────────────────── */}
       <section className="py-20 md:py-32 bg-charcoal-800">
         <div className="container-luxury">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-2xl">
               <div className="section-label text-sandstone-400">Process</div>
               <h1 className="font-serif text-display-xl text-white mb-6">
@@ -107,7 +107,7 @@ export default async function HowItWorksPage() {
                 powered by HSIOS™ and designed for premium residential complexity.
               </p>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

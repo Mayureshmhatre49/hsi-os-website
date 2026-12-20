@@ -119,13 +119,14 @@ export default async function AboutPage() {
             fill
             className="object-cover opacity-25"
             priority
+            fetchPriority="high"
             quality={85}
             sizes="100vw"
           />
           <div className="absolute inset-0 bg-charcoal-900/60" />
         </div>
         <div className="container-luxury relative z-10">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-2xl">
               <div className="section-label text-sandstone-400">About HSI</div>
               <h1 className="font-serif text-display-xl text-white mb-6">
@@ -136,7 +137,7 @@ export default async function AboutPage() {
                 Built from real project experience. Engineered to ensure what is designed, gets built — precisely and responsibly.
               </p>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

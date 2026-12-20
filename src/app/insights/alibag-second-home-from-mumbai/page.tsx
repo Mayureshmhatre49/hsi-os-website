@@ -90,7 +90,7 @@ export default function AlibagSecondHomeFromMumbaiPage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4 justify-center">Guide · Mumbai to Alibag · 8 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               Building an Alibag Second Home{' '}
@@ -100,7 +100,7 @@ export default function AlibagSecondHomeFromMumbaiPage() {
               The practical playbook for Mumbai families building a villa across the harbour — what to
               plan first, when to build, and how to stay in control without living on site.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

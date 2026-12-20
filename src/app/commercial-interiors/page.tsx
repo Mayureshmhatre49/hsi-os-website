@@ -132,7 +132,7 @@ export default async function CommercialInteriorsPage() {
 
         <div className="container-luxury relative z-10 py-20 lg:py-32">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-            <RevealOnScroll>
+            <div>
               <div className="section-label text-sandstone-400">Commercial Interior Execution</div>
               <h1 className="font-serif text-display-xl text-white mb-6">
                 Structured Execution<br />
@@ -148,10 +148,10 @@ export default async function CommercialInteriorsPage() {
                 <Link href="/contact" className="btn btn-bronze">Discuss Your Project</Link>
                 <Link href="/hsi-os" className="btn btn-outline-white">Explore the Platform</Link>
               </div>
-            </RevealOnScroll>
+            </div>
 
             {/* Zone Tracking Mockup */}
-            <RevealOnScroll delay={0.15}>
+            <div>
               <div className="bg-charcoal-800/80 rounded-2xl border border-white/8 p-7 backdrop-blur-sm">
                 <div className="flex items-center justify-between mb-6">
                   <div>
@@ -193,7 +193,7 @@ export default async function CommercialInteriorsPage() {
                   </div>
                 </div>
               </div>
-            </RevealOnScroll>
+            </div>
           </div>
         </div>
       </section>

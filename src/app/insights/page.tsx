@@ -122,7 +122,7 @@ export default function InsightsPage() {
       {/* ── HERO ──────────────────────────────────────────── */}
       <section className="py-32 bg-charcoal-800">
         <div className="container-luxury">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-2xl">
               <div className="section-label text-sandstone-400">Insights</div>
               <h1 className="font-serif text-display-xl text-white mb-5">
@@ -133,7 +133,7 @@ export default function InsightsPage() {
                 Field notes, guides and thought leadership from the frontlines of premium interior builds.
               </p>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

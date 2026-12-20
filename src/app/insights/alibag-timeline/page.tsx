@@ -119,7 +119,7 @@ export default async function BlogAlibagTimelinePage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4">Guide · Execution Intelligence · 6 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               Alibag Villa Interior: What to Expect from{' '}
@@ -129,7 +129,7 @@ export default async function BlogAlibagTimelinePage() {
               A step-by-step breakdown of how HSIOS™ manages the lifecycle of a premium luxury
               execution from blank canvas to handed-over home.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

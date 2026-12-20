@@ -79,7 +79,7 @@ export default async function BlogNriCostInflationPage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4">Cost Intelligence · NRI Series · 5 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               The &ldquo;NRI Premium&rdquo;: Why Local Contractors Overcharge and{' '}
@@ -89,7 +89,7 @@ export default async function BlogNriCostInflationPage() {
               Exposing the hidden margins in remote interior execution and enforcing radical
               financial transparency to protect your capital.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

@@ -71,13 +71,14 @@ export default async function ForDevelopersPage() {
             fill
             className="object-cover"
             priority
+            fetchPriority="high"
             quality={85}
             sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal-900/92 via-charcoal-800/50 to-charcoal-900/25" />
         </div>
         <div className="container-luxury relative z-10">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-2xl">
               <div className="section-label text-sandstone-400">For Developers</div>
               <h1 className="font-serif text-display-xl text-white mb-6">
@@ -92,7 +93,7 @@ export default async function ForDevelopersPage() {
                 <Link href="/hsi-os" className="btn btn-outline-white">Explore Our Platform</Link>
               </div>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

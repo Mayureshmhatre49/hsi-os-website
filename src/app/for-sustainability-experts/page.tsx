@@ -114,7 +114,7 @@ export default async function ForSustainabilityExpertsPage() {
       {/* ── HERO ── */}
       <section className="section-py bg-charcoal-800 pt-40">
         <div className="container-luxury max-w-3xl">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400">For Sustainability Experts</div>
             <h1 className="font-serif text-display-xl text-white mt-3 mb-7 leading-[1.05]">
               Sustainability scored across{' '}
@@ -129,7 +129,7 @@ export default async function ForSustainabilityExpertsPage() {
               <Link href="/contact" className="btn btn-bronze">Request a Demo</Link>
               <Link href="/sustainability" className="btn btn-outline-white">Sustainability Page</Link>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

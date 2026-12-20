@@ -78,7 +78,7 @@ export default async function BlogSustainableLuxuryPage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4">Insights · Sustainability · 6 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               Sustainable Luxury Interiors: Why &ldquo;Good Looking&rdquo; is{' '}
@@ -88,7 +88,7 @@ export default async function BlogSustainableLuxuryPage() {
               The true mark of modern luxury isn&apos;t just aesthetics — it&apos;s the intelligence and responsibility 
               behind the execution.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

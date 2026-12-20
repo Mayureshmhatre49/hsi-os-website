@@ -282,7 +282,7 @@ export default function DigitalTwinPage() {
         <div className="absolute top-0 right-0 w-[560px] h-[560px] bg-sandstone-600/10 rounded-full blur-3xl pointer-events-none" />
         <div className="container-luxury relative z-10">
           <div className="grid lg:grid-cols-[1.15fr_0.85fr] gap-14 items-center">
-            <RevealOnScroll>
+            <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sandstone-400/15 border border-sandstone-400/30 text-sandstone-300 text-[11px] font-bold tracking-[0.14em] uppercase mb-6">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                 Live System · Online Demos Available
@@ -302,11 +302,11 @@ export default function DigitalTwinPage() {
               <p className="text-sm text-warmgray-400">
                 Book an online video demo to see the live operating system, or schedule complete implementation for your villa. Energy monitoring & automation included.
               </p>
-            </RevealOnScroll>
+            </div>
 
-            <RevealOnScroll delay={0.1}>
+            <div>
               <AssetCardMock />
-            </RevealOnScroll>
+            </div>
           </div>
         </div>
       </section>

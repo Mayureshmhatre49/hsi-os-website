@@ -195,13 +195,14 @@ export default async function ProjectsPage() {
             fill
             className="object-cover opacity-30"
             priority
+            fetchPriority="high"
             quality={85}
             sizes="100vw"
           />
           <div className="absolute inset-0 bg-charcoal-900/50" />
         </div>
         <div className="container-luxury relative z-10">
-          <RevealOnScroll>
+          <div>
             <div className="max-w-2xl">
               <div className="section-label text-sandstone-400">Our Work</div>
               <h1 className="font-serif text-display-xl text-white mb-6">
@@ -212,7 +213,7 @@ export default async function ProjectsPage() {
                 Seven villas on the Konkan coast — each with its trade conflicts caught on paper, its budget tracked live and its handover documented. Every feature of HSIOS™ came from projects like these.
               </p>
             </div>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

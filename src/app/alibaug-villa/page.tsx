@@ -267,6 +267,7 @@ function HeroSection() {
           fill
           className="object-cover object-center"
           priority
+          fetchPriority="high"
           quality={92}
         />
       </motion.div>

@@ -109,7 +109,7 @@ export default async function SecurityPage() {
       {/* ── HERO ── */}
       <section className="section-py bg-charcoal-800 pt-40">
         <div className="container-luxury max-w-3xl">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400">Trust · Security · Engineering</div>
             <h1 className="font-serif text-display-xl text-white mt-3 mb-7 leading-[1.05]">
               Security as a{' '}
@@ -120,7 +120,7 @@ export default async function SecurityPage() {
               and family financial decisions. HSIOS™ is engineered with the same security posture
               you&apos;d expect from a private banking application — because the data deserves it.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

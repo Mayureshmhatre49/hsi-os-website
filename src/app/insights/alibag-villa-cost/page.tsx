@@ -81,7 +81,7 @@ export default async function BlogAlibagVillaCostPage() {
       {/* ── ARTICLE HERO ── */}
       <section className="pt-40 pb-16 bg-charcoal-900">
         <div className="container-luxury max-w-3xl text-center">
-          <RevealOnScroll>
+          <div>
             <div className="section-label text-sandstone-400 mb-4">Cost Intelligence · Alibag · 5 Min Read</div>
             <h1 className="font-serif text-display-xl text-white mb-6">
               How Much Does a Villa Interior Cost in{' '}
@@ -91,7 +91,7 @@ export default async function BlogAlibagVillaCostPage() {
               A transparent breakdown of premium execution costs, the hidden coastal premium, and
               why standard quotes consistently fail coastal villa owners.
             </p>
-          </RevealOnScroll>
+          </div>
         </div>
       </section>
 

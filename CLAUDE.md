@@ -217,7 +217,7 @@ script-src  {see above}
 style-src   'self' 'unsafe-inline'
 font-src    'self' data:
 img-src     'self' data: blob: https://hestiavillas.in https://www.hsios.in https://www.facebook.com
-connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com https://connect.facebook.net
+connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com https://connect.facebook.net https://c0-6fa785b9720f4f63a070b585fe6b7723.ecs.us-east-2.on.aws https://vwdb33u4tj1q.cloud.run   (Meta CAPI Gateway)
 frame-src   'none'
 frame-ancestors 'none'
 form-action 'self'
