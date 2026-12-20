@@ -75,8 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // SEO keyword pages
     { url: '/luxury-interior-execution-india',    priority: 0.9, changeFrequency: 'monthly' as const },
     // /villa-interior-project-management, /turnkey-home-interiors and
-    // /second-home-interior-design canonicalise to the page above, so they are
-    // deliberately left out — sitemaps should list canonical URLs only.
+    // /second-home-interior-design 301-redirect to the page above (next.config.ts).
     // Blog posts
     { url: '/insights/alibag-second-home-from-mumbai',          priority: 0.8, changeFrequency: 'monthly' as const },
     { url: '/insights/mumbai-apartment-renovation-society-noc', priority: 0.8, changeFrequency: 'monthly' as const },

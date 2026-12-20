@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { FileText, GitBranch, BarChart2, Camera, CheckSquare, Archive, MapPin } from 'lucide-react'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
 import ExecutionDisciplines from '@/components/ui/ExecutionDisciplines'
-import { getAlternates, breadcrumb, serviceSchema } from '@/lib/seo'
+import { getAlternates, breadcrumb, serviceSchema, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 import { FACTS } from '@/content/facts'
 import { WHATSAPP_NUMBER } from '@/lib/contact'
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'Turnkey interior execution for villas and second homes, or an execution partner for architects — one accountable team, delivered through HSIOS™.',
   alternates: getAlternates('/services'),
+  ...socialMeta('/services', 'Services — Turnkey Interior Execution', 'Turnkey interior execution for villas and second homes, or an execution partner for architects — one accountable team, delivered through HSIOS™.'),
 }
 
 const breadcrumbSchema = breadcrumb([

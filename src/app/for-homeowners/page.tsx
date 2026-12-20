@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
-import { getAlternates, breadcrumb, serviceSchema } from '@/lib/seo'
+import { getAlternates, breadcrumb, serviceSchema, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 import { getVerifiedTestimonial } from '@/content/testimonials'
 
@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'Build your Alibag villa with cost clarity, live progress tracking and daily photo proof — even from Mumbai or abroad. Turnkey interior execution by HSI.',
   alternates: getAlternates('/for-homeowners'),
+  ...socialMeta('/for-homeowners', 'For Homeowners — Interior Execution, Full Visibility', 'Build your Alibag villa with cost clarity, live progress tracking and daily photo proof — even from Mumbai or abroad. Turnkey interior execution by HSI.'),
 }
 
 const serviceData = serviceSchema({

@@ -2,13 +2,14 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
 import { JsonLd } from '@/lib/JsonLd'
-import { getAlternates, breadcrumb } from '@/lib/seo'
+import { getAlternates, breadcrumb, socialMeta } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Insights — Execution Intelligence for Interiors',
   description:
     'Field notes and guides on luxury interior execution in India — Alibag villa interiors, NRI remote management and cost transparency.',
   alternates: getAlternates('/insights'),
+  ...socialMeta('/insights', 'Insights — Execution Intelligence for Interiors', 'Field notes and guides on luxury interior execution in India — Alibag villa interiors, NRI remote management and cost transparency.'),
 }
 
 const posts = [

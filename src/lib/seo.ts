@@ -14,6 +14,39 @@ export function getAlternates(path: string) {
   }
 }
 
+/**
+ * Page-specific Open Graph + Twitter tags. Without these a page inherits the
+ * root layout's openGraph, so shares show the homepage URL and title.
+ * The default share image is set explicitly: once a page defines its own
+ * openGraph, Next.js no longer falls back to app/opengraph-image.jpg.
+ */
+const DEFAULT_SHARE_IMAGE = {
+  url: '/opengraph-image.jpg',
+  width: 1200,
+  height: 630,
+  alt: 'Casa Frangipani villa interior, Alibag — executed by Hestia Smart Interiors',
+}
+
+export function socialMeta(path: string, title: string, description: string) {
+  return {
+    openGraph: {
+      type: 'website' as const,
+      locale: 'en_IN',
+      siteName: 'Hestia Smart Interiors',
+      url: `${BASE}${path}`,
+      title,
+      description,
+      images: [DEFAULT_SHARE_IMAGE],
+    },
+    twitter: {
+      card: 'summary_large_image' as const,
+      title,
+      description,
+      images: [DEFAULT_SHARE_IMAGE.url],
+    },
+  }
+}
+
 /** Builds a Schema.org BreadcrumbList object. */
 export function breadcrumb(items: Array<{ name: string; url: string }>) {
   return {

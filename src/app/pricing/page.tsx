@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { FileText, Zap, BarChart2, Eye, CheckSquare, Leaf, Archive, Maximize2, Layers, MapPin, GitBranch } from 'lucide-react'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
 import QuickAnswer from '@/components/ui/QuickAnswer'
-import { getAlternates } from '@/lib/seo'
+import { getAlternates, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 import { getVerifiedTestimonial } from '@/content/testimonials'
 import { FACTS } from '@/content/facts'
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'What drives the investment in a luxury villa interior in Alibag and the Konkan coast — structured, transparent pricing with no hidden costs, tracked in HSIOS™.',
   alternates: getAlternates('/pricing'),
+  ...socialMeta('/pricing', 'Pricing — Transparent Project Investment', 'What drives the investment in a luxury villa interior in Alibag and the Konkan coast — structured, transparent pricing with no hidden costs, tracked in HSIOS™.'),
 }
 
 const drivers = [

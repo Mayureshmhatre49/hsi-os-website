@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { socialMeta } from '@/lib/seo'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
@@ -6,6 +7,7 @@ export const metadata: Metadata = {
   description: 'Privacy Policy for Hestia Smart Interiors and HSIOS™ — how we collect, use, and protect your personal information.',
   alternates: { canonical: 'https://www.hsios.in/privacy' },
   robots: { index: false },
+  ...socialMeta('/privacy', 'Privacy Policy', 'Privacy Policy for Hestia Smart Interiors and HSIOS™ — how we collect, use, and protect your personal information.'),
 }
 
 export default function PrivacyPage() {

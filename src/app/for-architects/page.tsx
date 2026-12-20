@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
-import { getAlternates, breadcrumb, serviceSchema } from '@/lib/seo'
+import { getAlternates, breadcrumb, serviceSchema, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 import { getVerifiedTestimonial } from '@/content/testimonials'
 
@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'HSIOS™ protects your design intent on site — conflict detection, milestone-verified execution and documented decisions for premium residential projects.',
   alternates: getAlternates('/for-architects'),
+  ...socialMeta('/for-architects', 'For Architects & Designers — Your Execution Partner', 'HSIOS™ protects your design intent on site — conflict detection, milestone-verified execution and documented decisions for premium residential projects.'),
 }
 
 const serviceData = serviceSchema({

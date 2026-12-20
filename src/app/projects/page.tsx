@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
-import { getAlternates, breadcrumb } from '@/lib/seo'
+import { getAlternates, breadcrumb, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 import { ClientFeature } from '@/components/ui/ClientSpotlight'
 
@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description:
     'How HSIOS™ delivered 7 premium villa interiors — conflicts caught before execution, live budget tracking and full documentation from start to handover.',
   alternates: getAlternates('/projects'),
+  ...socialMeta('/projects', 'Projects & Case Studies — Luxury Villa Interiors', 'How HSIOS™ delivered 7 premium villa interiors — conflicts caught before execution, live budget tracking and full documentation from start to handover.'),
 }
 
 const projects = [

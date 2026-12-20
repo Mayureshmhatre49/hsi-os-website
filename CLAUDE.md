@@ -124,9 +124,7 @@ The website is **not** a design portfolio. It is a precision-positioned brand pl
 | `/nashik-villa-interiors` | SEO landing — Nashik |
 | `/nri-home-interior-management` | SEO landing — NRI clients |
 | `/luxury-interior-execution-india` | SEO landing — India-wide luxury execution |
-| `/second-home-interior-design` | SEO landing — Second home interiors |
-| `/turnkey-home-interiors` | SEO landing — Turnkey interiors |
-| `/villa-interior-project-management` | SEO landing — Villa project management |
+| `/second-home-interior-design`, `/turnkey-home-interiors`, `/villa-interior-project-management` | 301 → `/luxury-interior-execution-india` (merged keyword pages) |
 | `/insights/alibag-second-home-from-mumbai` | Guide — building an Alibag villa from Mumbai |
 | `/insights/mumbai-apartment-renovation-society-noc` | Guide — Mumbai society NOC & renovation rules |
 | `/privacy`, `/terms` | Legal pages |

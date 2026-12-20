@@ -3,13 +3,14 @@ import Link from 'next/link'
 import Image from 'next/image'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
 import { JsonLd } from '@/lib/JsonLd'
-import { breadcrumb } from '@/lib/seo'
+import { breadcrumb, socialMeta } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Sustainability Built Into Every Decision — HSIOS™',
   description:
     'How HSIOS™ builds sustainability into interior execution — specified materials, less rework and smarter procurement. Luxury, built responsibly.',
   alternates: { canonical: 'https://www.hsios.in/sustainability' },
+  ...socialMeta('/sustainability', 'Sustainability Built Into Every Decision — HSIOS™', 'How HSIOS™ builds sustainability into interior execution — specified materials, less rework and smarter procurement. Luxury, built responsibly.'),
 }
 
 /* ── Inline SVG icons — no emoji, no external library ─── */

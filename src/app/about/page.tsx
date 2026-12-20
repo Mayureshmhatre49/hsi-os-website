@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import { Target, Eye, Building2, Settings, Users, Leaf } from 'lucide-react'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
-import { getAlternates, breadcrumb } from '@/lib/seo'
+import { getAlternates, breadcrumb, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 
 export const metadata: Metadata = {
@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   description:
     'Meet the team behind Hestia Smart Interiors — Nishant Mhatre, Sanjay Joshi and Vishal Patil — and the vision that built HSIOS™.',
   alternates: getAlternates('/about'),
+  ...socialMeta('/about', 'About HSI — Leadership, Vision & Values', 'Meet the team behind Hestia Smart Interiors — Nishant Mhatre, Sanjay Joshi and Vishal Patil — and the vision that built HSIOS™.'),
 }
 
 const values = [
@@ -49,7 +50,7 @@ const nishantSchema = {
   name: 'Nishant Mhatre',
   jobTitle: 'Founder & CEO',
   worksFor: { '@id': 'https://www.hsios.in/#organization' },
-  image: 'https://www.hsios.in/nishant-mhatre.jpg',
+  image: 'https://www.hsios.in/nishant-mhatre-2026.jpg',
   description:
     'Founder & CEO of Hestia Smart Interiors with 20+ years of international experience in real estate, technology, and AI-driven digital transformation.',
   url: 'https://www.hsios.in/about#nishant-mhatre',
@@ -150,7 +151,7 @@ export default async function AboutPage() {
                 <div className="absolute -inset-3 bg-sandstone-100 rounded-[2rem] -rotate-1 opacity-80" />
                 <div className="relative bg-charcoal-800 aspect-[4/5] rounded-[1.5rem] overflow-hidden shadow-2xl max-w-sm mx-auto lg:max-w-none">
                   <Image
-                    src="/nishant-mhatre.jpg"
+                    src="/nishant-mhatre-2026.jpg"
                     alt="Nishant Mhatre — Founder of Hestia Smart Interiors"
                     fill
                     className="object-cover object-top filter grayscale hover:grayscale-0 transition-all duration-700"

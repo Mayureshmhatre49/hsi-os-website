@@ -3,7 +3,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { Repeat2, LayoutDashboard, ShoppingBag, ClipboardList, Eye, Zap } from 'lucide-react'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
-import { getAlternates, breadcrumb, serviceSchema } from '@/lib/seo'
+import { getAlternates, breadcrumb, serviceSchema, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 import { ClientFeature } from '@/components/ui/ClientSpotlight'
 import { getVerifiedTestimonial } from '@/content/testimonials'
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   description:
     'Consistent interior execution across sample villas and multi-villa developments in the Alibag belt — quality, procurement and buyer visibility in HSIOS™.',
   alternates: getAlternates('/for-developers'),
+  ...socialMeta('/for-developers', 'For Developers — Sample Villas & Multi-Villa Execution', 'Consistent interior execution across sample villas and multi-villa developments in the Alibag belt — quality, procurement and buyer visibility in HSIOS™.'),
 }
 
 const serviceData = serviceSchema({

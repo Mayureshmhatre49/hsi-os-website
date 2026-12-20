@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { socialMeta } from '@/lib/seo'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
@@ -6,6 +7,7 @@ export const metadata: Metadata = {
   description: 'Terms of Service for Hestia Smart Interiors and HSIOS™ — the terms governing use of our website and services.',
   alternates: { canonical: 'https://www.hsios.in/terms' },
   robots: { index: false },
+  ...socialMeta('/terms', 'Terms of Service', 'Terms of Service for Hestia Smart Interiors and HSIOS™ — the terms governing use of our website and services.'),
 }
 
 export default function TermsPage() {

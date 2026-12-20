@@ -102,6 +102,13 @@ const nextConfig: NextConfig = {
       { source: '/index.html', destination: '/', permanent: true },
       // Platform demo is paused — send /demo to the consultation flow (§3.13).
       { source: '/demo', destination: '/contact', permanent: true },
+      // Keyword pages merged into the India-wide execution page; they used to
+      // canonicalise there, which Google ignores when the content differs.
+      ...['second-home-interior-design', 'turnkey-home-interiors', 'villa-interior-project-management'].map((slug) => ({
+        source: `/${slug}`,
+        destination: '/luxury-interior-execution-india',
+        permanent: true,
+      })),
       // Blog posts relocated to /insights/<slug> (§3.15).
       ...blogSlugs.flatMap((slug) => [
         { source: `/blog-${slug}`,      destination: `/insights/${slug}`, permanent: true },

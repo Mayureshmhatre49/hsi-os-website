@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { FileText, DollarSign, CalendarCheck } from 'lucide-react'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
-import { getAlternates, breadcrumb } from '@/lib/seo'
+import { getAlternates, breadcrumb, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 
 export const metadata: Metadata = {
@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   description:
     'A structured, phase-by-phase approach to luxury interior execution. From project understanding to handover — here is exactly how HSI and HSIOS™ work.',
   alternates: getAlternates('/how-it-works'),
+  ...socialMeta('/how-it-works', 'How It Works — The HSI Execution Process', 'A structured, phase-by-phase approach to luxury interior execution. From project understanding to handover — here is exactly how HSI and HSIOS™ work.'),
 }
 
 const phases = [

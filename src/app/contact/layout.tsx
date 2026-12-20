@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { getAlternates, breadcrumb } from '@/lib/seo'
+import { getAlternates, breadcrumb, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 
 export const metadata: Metadata = {
@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description:
     'WhatsApp, call or visit Hestia Smart Interiors — offices in Alibag and Pune. A member of our team usually replies on WhatsApp within 2 hours.',
   alternates: getAlternates('/contact'),
+  ...socialMeta('/contact', 'Contact — Book a Private Consultation', 'WhatsApp, call or visit Hestia Smart Interiors — offices in Alibag and Pune. A member of our team usually replies on WhatsApp within 2 hours.'),
 }
 
 const contactPageSchema = {

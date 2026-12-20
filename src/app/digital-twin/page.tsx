@@ -16,7 +16,7 @@ import { twinFaqs } from '@/content/digital-twin'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'HSIOS™ Digital Twin — Luxury Home Records, 24/7 Energy Monitoring & Smart Automation | Hestia Smart Interiors',
+    absolute: 'HSIOS™ Digital Twin — Home Records & Energy Monitoring | HSI',
   },
   description:
     'A verified digital ledger of your luxury villa’s assets, 24/7 live energy monitoring via 3-phase smart meter, and remote appliance switching. Book an online demo or schedule villa implementation.',

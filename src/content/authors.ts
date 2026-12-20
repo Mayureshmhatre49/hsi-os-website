@@ -16,7 +16,7 @@ export const AUTHORS: Record<string, Author> = {
     name: 'Nishant Mhatre',
     jobTitle: 'Founder & CEO',
     role: 'Founder & CEO',
-    image: 'https://www.hsios.in/nishant-mhatre.jpg',
+    image: 'https://www.hsios.in/nishant-mhatre-2026.jpg',
     id: 'https://www.hsios.in/about#nishant-mhatre',
     bio: 'Founder & CEO of Hestia Smart Interiors with 20+ years of international experience merging real estate, technology, and execution intelligence.',
     aboutUrl: '/about#nishant-mhatre',

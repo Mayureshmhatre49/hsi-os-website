@@ -6,7 +6,7 @@ import {
   ShieldCheck, BarChart2, Clock, GitBranch,
 } from 'lucide-react'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
-import { getAlternates, breadcrumb, serviceSchema } from '@/lib/seo'
+import { getAlternates, breadcrumb, serviceSchema, socialMeta } from '@/lib/seo'
 import { JsonLd } from '@/lib/JsonLd'
 
 export const metadata: Metadata = {
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Structured interior execution for retail stores, experience centres, F&B outlets and franchise rollouts — zone-based tracking and fixture BOQs in HSIOS™.',
   alternates: getAlternates('/commercial-interiors'),
+  ...socialMeta('/commercial-interiors', 'Commercial Interior Execution — Retail & F&B', 'Structured interior execution for retail stores, experience centres, F&B outlets and franchise rollouts — zone-based tracking and fixture BOQs in HSIOS™.'),
 }
 
 const serviceData = serviceSchema({

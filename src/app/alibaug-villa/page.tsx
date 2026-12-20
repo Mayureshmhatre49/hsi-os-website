@@ -1327,7 +1327,7 @@ function CasaFrangipaniSection() {
               </blockquote>
               <div className="flex items-center gap-3">
                 <div className="relative w-8 h-8 rounded-full overflow-hidden flex-shrink-0">
-                  <Image src="/nishant-mhatre.jpg" alt="Nishant Mhatre" fill className="object-cover" />
+                  <Image src="/nishant-mhatre-2026.jpg" alt="Nishant Mhatre" fill className="object-cover" />
                 </div>
                 <div>
                   <div className="text-charcoal-800 text-xs font-semibold">Nishant Mhatre</div>
@@ -2189,7 +2189,7 @@ function OwnershipModeSection() {
 ══════════════════════════════════════════════════════════════ */
 const LEADERS = [
   {
-    img: '/nishant-mhatre.jpg',
+    img: '/nishant-mhatre-2026.jpg',
     name: 'Nishant Mhatre',
     title: 'Founder & CEO',
     badge: 'Founder',

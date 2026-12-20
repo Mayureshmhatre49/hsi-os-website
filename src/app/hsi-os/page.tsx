@@ -13,17 +13,18 @@ import FAQAccordion from '@/components/ui/FAQAccordion'
 import PlatformPreview from '@/components/ui/PlatformPreview'
 import ClientViewMockup, { type ClientViewKey } from '@/components/ui/ClientViewMockups'
 import EngagementModels from '@/components/ui/EngagementModels'
-import { getAlternates, breadcrumb } from '@/lib/seo'
+import { getAlternates, breadcrumb, socialMeta } from '@/lib/seo'
 import { WHATSAPP_NUMBER } from '@/lib/contact'
 import { faqs } from '@/content/hsios-faqs'
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'HSIOS™ Platform — How It Works | Hestia Smart Interiors',
+    absolute: 'HSIOS™ — The Interior Execution Operating System | HSI',
   },
   description:
     'How HSIOS™ runs a build from brief to handover: BOQ and budget, clash detection, daily photo proof, digital approvals, milestone QA and a permanent handover dossier.',
   alternates: getAlternates('/hsi-os'),
+  ...socialMeta('/hsi-os', 'HSIOS™ — The Interior Execution Operating System', 'How HSIOS™ runs a build from brief to handover: BOQ and budget, clash detection, daily photo proof, digital approvals, milestone QA and a permanent handover dossier.'),
 }
 
 /* Client-facing SoftwareApplication schema — no internal engine detail. */
@@ -200,7 +201,7 @@ export default function HSIOSPage() {
               {/* [CONFIRM] add "Every HSI client gets access at no extra cost." once Nishant confirms the wording. */}
             </p>
             <div className="flex flex-wrap gap-3">
-              <Link href="/demo" className="btn btn-bronze">Request a Demo</Link>
+              <Link href="/contact" className="btn btn-bronze">Request a Demo</Link>
               <a href="#how-it-works" className="btn btn-outline-white">See how it works</a>
             </div>
           </RevealOnScroll>
@@ -488,7 +489,7 @@ export default function HSIOSPage() {
               over video if you’re building from another city or abroad.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link href="/demo" className="btn btn-bronze inline-flex items-center gap-2">
+              <Link href="/contact" className="btn btn-bronze inline-flex items-center gap-2">
                 Request a Demo <ArrowRight size={16} />
               </Link>
               <Link href="/contact" className="btn btn-outline-white">Book a Private Consultation</Link>
