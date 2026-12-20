@@ -15,7 +15,7 @@ export const metadata: Metadata = {
       'Qualify your luxury residential interior project. Precision execution, milestone-verified outcomes, and complete design-to-delivery fidelity.',
     images: [
       {
-        url: 'https://www.hsios.in/projects-casa-frangipani-1.jpg',
+        url: 'https://www.hsios.in/opengraph-image.jpg',
         width: 1200,
         height: 630,
         alt: 'Hestia Smart Interiors — Luxury Villa Execution',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: 'Consultation Request | Hestia Smart Interiors',
     description:
       'Tell us about your property and planning timeline. Premium residential interiors powered by HSIOS™.',
-    images: ['https://www.hsios.in/projects-casa-frangipani-1.jpg'],
+    images: ['https://www.hsios.in/opengraph-image.jpg'],
   },
 }
 

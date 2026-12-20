@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     title: 'Villa Interiors in Nashik — HSIOS™',
     description: 'Luxury villa execution for Nashik vineyard estates and weekend homes, powered by HSIOS™.',
     url: 'https://www.hsios.in/nashik-villa-interiors',
-    alternateLocale: ['en_GB', 'en_US', 'en_AU', 'en_SG'],
     images: [OG_IMAGE],
   },
 }

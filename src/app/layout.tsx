@@ -49,7 +49,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    alternateLocale: ['en_GB', 'en_US', 'en_AU', 'en_SG'],
     url: 'https://www.hsios.in',
     siteName: 'Hestia Smart Interiors',
     title: 'Hestia Smart Interiors — Luxury Villa Interiors, Responsibly Delivered',
@@ -340,7 +339,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const ga4Id = process.env.NEXT_PUBLIC_GA4_ID
 
   return (
-    <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
+    <html lang="en-IN" className={`${playfair.variable} ${inter.variable}`}>
       <head>
         {/* Geo targeting */}
         <meta name="geo.region" content="IN-MH" />

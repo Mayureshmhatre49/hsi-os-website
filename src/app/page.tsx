@@ -29,13 +29,13 @@ export const metadata: Metadata = {
     title: 'Luxury Villa Interiors in Alibag — Turnkey Execution',
     description:
       'Turnkey luxury villa interior execution in Alibag and the Konkan coast — live budget, daily photo proof and digital approvals for Mumbai and NRI owners.',
-    images: [{ url: '/projects-casa-frangipani-1.jpg', width: 1200, height: 630, alt: 'Casa Frangipani villa interior, Alibag — Hestia Smart Interiors' }],
+    images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'Casa Frangipani villa interior, Alibag — Hestia Smart Interiors' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Luxury Villa Interiors in Alibag — Turnkey Execution',
     description: 'Turnkey villa interior execution in Alibag — live budget, daily photo proof and digital approvals for Mumbai and NRI owners.',
-    images: ['/projects-casa-frangipani-1.jpg'],
+    images: ['/opengraph-image.jpg'],
   },
 }
 

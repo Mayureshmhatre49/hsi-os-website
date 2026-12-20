@@ -17,7 +17,7 @@ export const metadata: Metadata = {
       'Build your Alibag luxury villa without the chaos. Monsoon-proof execution, marine-grade materials, real-time visibility, minimal surprises. 7 villas delivered. See how.',
     images: [
       {
-        url: 'https://www.hsios.in/projects-casa-frangipani-1.jpg',
+        url: 'https://www.hsios.in/opengraph-image.jpg',
         width: 1200,
         height: 630,
         alt: 'Casa Frangipani — ₹2.8Cr luxury villa, delivered 3 months early',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     creator: '@hestiavillas',
     title: 'Monsoon-Proof Villa Execution in Alibaug',
     description: 'Delivered 3 months early. Overruns 30% below industry. Minimal rework. See Casa Frangipani case study →',
-    images: ['https://www.hsios.in/projects-casa-frangipani-1.jpg'],
+    images: ['https://www.hsios.in/opengraph-image.jpg'],
   },
 }
 

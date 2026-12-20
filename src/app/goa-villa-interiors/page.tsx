@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     title: 'Goa Villa Interiors — Hestia Smart Interiors',
     description: 'Luxury Goa villa execution with total transparency, powered by HSIOS™.',
     url: 'https://www.hsios.in/goa-villa-interiors',
-    alternateLocale: ['en_GB', 'en_US', 'en_AU', 'en_SG'],
     images: [OG_IMAGE],
   },
 }

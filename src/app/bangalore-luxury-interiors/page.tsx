@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     title: 'Luxury Interiors in Bangalore — Smart Execution by HSIOS™',
     description: 'Modern, tech-enabled premium interior execution for Bangalore residences, powered by HSIOS™.',
     url: 'https://www.hsios.in/bangalore-luxury-interiors',
-    alternateLocale: ['en_GB', 'en_US', 'en_AU', 'en_SG'],
     images: [OG_IMAGE],
   },
 }

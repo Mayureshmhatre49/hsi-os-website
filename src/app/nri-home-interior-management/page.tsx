@@ -16,8 +16,7 @@ export const metadata: Metadata = {
     title: 'NRI Home Interior Management — Build in India from Anywhere',
     description: 'Build your luxury Indian home from Dubai, London, or New York with total transparency — powered by HSIOS™.',
     url: 'https://www.hsios.in/nri-home-interior-management',
-    alternateLocale: ['en_GB', 'en_US', 'en_AU', 'en_SG'],
-    images: [{ url: '/projects-casa-frangipani-1.jpg', width: 1200, height: 630, alt: 'Casa Frangipani villa interior, Alibag — built remotely for an NRI owner' }],
+    images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'Casa Frangipani villa interior, Alibag — built remotely for an NRI owner' }],
   },
 }
 

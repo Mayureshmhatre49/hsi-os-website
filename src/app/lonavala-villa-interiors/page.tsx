@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     title: 'Villa Interiors in Lonavala & Karjat — HSIOS™',
     description: 'Luxury hill retreat execution in Lonavala and Karjat, powered by HSIOS™.',
     url: 'https://www.hsios.in/lonavala-villa-interiors',
-    alternateLocale: ['en_GB', 'en_US', 'en_AU', 'en_SG'],
     images: [OG_IMAGE],
   },
 }

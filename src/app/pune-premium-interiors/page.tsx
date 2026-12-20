@@ -18,7 +18,6 @@ export const metadata: Metadata = {
     title: 'Premium Interiors in Pune — Hestia Smart Interiors',
     description: "Technology-driven interior execution for Pune's luxury residences, powered by HSIOS™.",
     url: 'https://www.hsios.in/pune-premium-interiors',
-    alternateLocale: ['en_GB', 'en_US', 'en_AU', 'en_SG'],
     images: [OG_IMAGE],
   },
 }

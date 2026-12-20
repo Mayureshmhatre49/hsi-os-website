@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description:
       'How HSIOS™ keeps your project data safe — role-based access, secure sign-in, a permanent audit trail, encrypted backups, and export on request.',
     url: PAGE_URL,
-    images: [{ url: '/projects-casa-frangipani-1.jpg', width: 1200, height: 630, alt: 'Hestia Smart Interiors — secure project execution' }],
+    images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'Hestia Smart Interiors — secure project execution' }],
   },
 }
 
