@@ -58,7 +58,7 @@ export const INDIA_OFFICES: Office[] = [
     country: 'India',
     label: 'Pune Office',
     company: 'Hestia Smart Interiors',
-    addressLines: ['C 706, Teerth Technospace', 'Behind Mercedes Benz Showroom', 'Baner, Pune – 411045'],
+    addressLines: ['B 706, Teerth Technospace', 'Behind Mercedes Benz Showroom', 'Baner, Pune – 411045'],
     phone: PHONES[1],
     mapsUrl: maps('Teerth Technospace, Baner, Pune 411045'),
   },

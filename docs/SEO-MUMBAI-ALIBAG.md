@@ -35,7 +35,7 @@ Each search intent has exactly one page that should rank. Don't create new pages
 ## 3. Google Business Profile (highest impact — do first)
 
 1. Create or claim the Alibag profile at **Mhatre Road, Dhokawade, Alibag 402201**, using exactly the address on the site, footer and schema. Add service areas: Alibag, Raigad, Mumbai, Navi Mumbai, Thane.
-   - Create a **second profile for the Pune office** (C 706, Teerth Technospace, Baner, Pune 411045, +91-9766645771). Each profile needs its own verification.
+   - Create a **second profile for the Pune office** (B 706, Teerth Technospace, Baner, Pune 411045, +91-9766645771). Each profile needs its own verification.
 2. **Primary category**: Interior designer. **Secondary**: Interior construction contractor, Construction company, General contractor.
 3. **Name**: exactly `Hestia Smart Interiors`. No keywords in the name (Google suspends for this).
 4. **Phone**: +91-8010234802 for Alibag, +91-9766645771 for Pune (both match the site). **Website**: `https://www.hsios.in/alibag-villa-interiors`, with UTM `?utm_source=gbp`.

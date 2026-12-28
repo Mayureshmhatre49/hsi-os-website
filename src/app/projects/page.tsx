@@ -9,12 +9,25 @@ import { ClientFeature } from '@/components/ui/ClientSpotlight'
 export const metadata: Metadata = {
   title: 'Projects & Case Studies — Luxury Villa Interiors',
   description:
-    'How HSIOS™ delivered 7 premium villa interiors — conflicts caught before execution, live budget tracking and full documentation from start to handover.',
+    'Seven premium villa interiors on HSIOS™, completed and in progress — conflicts caught before execution, live budget tracking and full documentation.',
   alternates: getAlternates('/projects'),
-  ...socialMeta('/projects', 'Projects & Case Studies — Luxury Villa Interiors', 'How HSIOS™ delivered 7 premium villa interiors — conflicts caught before execution, live budget tracking and full documentation from start to handover.'),
+  ...socialMeta('/projects', 'Projects & Case Studies — Luxury Villa Interiors', 'Seven premium villa interiors on HSIOS™, completed and in progress — conflicts caught before execution, live budget tracking and full documentation.'),
 }
 
-const projects = [
+type Project = {
+  name: string
+  location: string
+  tag: string
+  image: string
+  desc: string
+  href: string
+  featured?: boolean
+  /** Not handed over yet; the picture is a design render. */
+  inProgress?: boolean
+  metrics: { label: string; value: string }[]
+}
+
+const projects: Project[] = [
   {
     name: 'Casa Frangipani',
     location: 'Alibag',
@@ -31,6 +44,7 @@ const projects = [
   },
   {
     name: 'Serenity Villa',
+    inProgress: true,
     location: 'Dhokawade, Alibag',
     tag: 'Villa',
     image: '/hestia-serenity-villa.jpg',
@@ -57,6 +71,7 @@ const projects = [
   },
   {
     name: 'Villa Blue Haven',
+    inProgress: true,
     location: 'Alibag',
     tag: 'Renovation',
     image: '/hestia-villa-blue-haven.jpg',
@@ -70,6 +85,7 @@ const projects = [
   },
   {
     name: 'Villa Bellissimo',
+    inProgress: true,
     location: 'Village Awas, Alibag',
     tag: 'Villa',
     image: '/hestia-villa-bellissimo.jpg',
@@ -164,7 +180,7 @@ const itemListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Hestia Smart Interiors — Luxury Villa Portfolio',
-  description: 'Premium villa interior projects delivered by Hestia Smart Interiors using HSIOS™',
+  description: 'Premium villa interior projects, completed and in progress, by Hestia Smart Interiors using HSIOS™',
   url: 'https://www.hsios.in/projects',
   numberOfItems: projects.length,
   itemListElement: projects.map((p, i) => ({
@@ -210,7 +226,7 @@ export default async function ProjectsPage() {
                 <em className="not-italic text-sandstone-300">Delivered and Documented.</em>
               </h1>
               <p className="text-warmgray-300 text-lg leading-relaxed">
-                Seven villas on the Konkan coast — each with its trade conflicts caught on paper, its budget tracked live and its handover documented. Every feature of HSIOS™ came from projects like these.
+                Seven villa projects, completed and in progress — each with its trade conflicts caught on paper and its budget tracked live. Every feature of HSIOS™ came from projects like these.
               </p>
             </div>
           </div>
@@ -221,7 +237,7 @@ export default async function ProjectsPage() {
       <section className="py-12 bg-sandstone-700">
         <div className="container-luxury grid grid-cols-2 sm:grid-cols-4 gap-8 text-center text-white">
           {[
-            { val: '7',    label: 'Premium Villas Delivered' },
+            { val: '7',    label: 'Premium Villa Projects' },
             { val: '75',   label: 'Trade Conflicts Resolved Pre-Execution' },
             { val: '₹100Cr+', label: 'Execution Value Delivered' },
             { val: '30% Lower', label: 'Cost Overruns vs Industry' },
@@ -245,15 +261,15 @@ export default async function ProjectsPage() {
       <section className="section-py bg-ivory-100">
         <div className="container-luxury">
           <RevealOnScroll className="max-w-xl mb-16">
-            <div className="section-label">7 Completed Projects</div>
+            <div className="section-label">Completed &amp; In Progress</div>
             <h2 className="font-serif text-display-lg text-charcoal-800">
-              Premium Villas Delivered by{' '}
+              Premium Villa Projects by{' '}
               <span className="text-sandstone-600">Hestia.</span>
             </h2>
           </RevealOnScroll>
 
           <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-8">
-            {projects.map(({ name, location, tag, image, desc, href, featured, metrics }, i) => {
+            {projects.map(({ name, location, tag, image, desc, href, featured, inProgress, metrics }, i) => {
               const isInternal = href.startsWith('/')
               const cardClassName = 'group card-luxury flex h-full flex-col'
               const inner = (
@@ -261,7 +277,7 @@ export default async function ProjectsPage() {
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
                       src={image}
-                      alt={`${name} — Hestia Smart Interiors`}
+                      alt={`${name} — ${inProgress ? 'design render, project in progress' : 'Hestia Smart Interiors'}`}
                       fill
                       className="object-cover transition-transform duration-700 group-hover:scale-105"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
@@ -270,6 +286,11 @@ export default async function ProjectsPage() {
                     {featured && (
                       <div className="absolute top-4 left-4 badge-warm bg-sandstone-400/90 text-white border-sandstone-500">
                         Featured
+                      </div>
+                    )}
+                    {inProgress && (
+                      <div className="absolute top-4 left-4 rounded-full bg-charcoal-800/90 px-3 py-1 text-xs font-semibold tracking-wide text-white">
+                        In progress · Design render
                       </div>
                     )}
                   </div>
