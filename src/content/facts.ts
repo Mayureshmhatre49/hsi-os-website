@@ -80,8 +80,8 @@ export const FACTS = {
    */
   casaFrangipaniOutcome: '3 Months Ahead of Schedule',
 
-  /** Confirmed by Nishant (2026-10-19): Casa Frangipani built-up area. */
-  casaFrangipaniArea: '8,500 sq ft',
+  /** Confirmed by Nishant (2026-12-28): Casa Frangipani built-up area is 8,000 sq ft (was 8,500). */
+  casaFrangipaniArea: '8,000 sq ft',
 } as const
 
 export type Facts = typeof FACTS
