@@ -294,8 +294,8 @@ function WhatWeExecute() {
 
 /* ── 5. FEATURED PROJECTS ────────────────────────────────── */
 const secondaryProjects = [
-  { name: 'Serenity Villa',   image: '/hestia-serenity-villa.jpg',   scope: 'Complete interior · Alibag' },
-  { name: 'Villa Bellissimo', image: '/hestia-villa-bellissimo.jpg', scope: 'Complete interior · Alibag' },
+  { name: 'Serenity Villa',   image: '/hestia-serenity-villa.jpg',   scope: 'In progress · Design render · Alibag' },
+  { name: 'Villa Bellissimo', image: '/hestia-villa-bellissimo.jpg', scope: 'In progress · Design render · Alibag' },
   { name: 'Villa Awas',       image: '/hestia-villa-awas.jpg',       scope: 'Two homes merged · Alibag' },
 ]
 
@@ -307,7 +307,7 @@ function FeaturedProjects() {
           <div className="max-w-xl mb-10 lg:mb-14">
             <div className="section-label">Featured Projects</div>
             <h2 className="font-serif text-display-lg text-charcoal-800">
-              Delivered on the{' '}
+              Our work on the{' '}
               <span className="text-sandstone-600">Konkan coast.</span>
             </h2>
           </div>

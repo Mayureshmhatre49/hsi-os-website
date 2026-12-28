@@ -150,7 +150,7 @@ const localBusinessSchema = {
       url: 'https://www.hsios.in/contact',
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'C 706, Teerth Technospace, Behind Mercedes Benz Showroom, Baner',
+        streetAddress: 'B 706, Teerth Technospace, Behind Mercedes Benz Showroom, Baner',
         addressLocality: 'Pune',
         addressRegion: 'Maharashtra',
         postalCode: '411045',
