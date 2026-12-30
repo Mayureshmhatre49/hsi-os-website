@@ -23,6 +23,8 @@
   }
   // kind: form | whatsapp | call | email. Never sends names, numbers or answers.
   function track(kind, id) {
+    // Under ₹50 lakh: counted on its own, not as a lead, so ads do not learn to find more of them.
+    if (kind === "small_form") { if (gid) gtag("event", "small_project_enquiry", { transport_type: "beacon" }); return; }
     if (gid) {
       gtag("event", "generate_lead", { method: kind, transport_type: "beacon" });
       if (cfg.googleAdsId && labels[kind]) gtag("event", "conversion", { send_to: cfg.googleAdsId + "/" + labels[kind], transaction_id: id || "" });
@@ -77,14 +79,17 @@
   // One question per step. A tap answers and moves on; keyboard users get a Continue button.
   var cur = 0, last = steps.length - 1, moving = 0;
   function refresh() {
-    var r = steps[cur].querySelector("input[type=radio]:checked"), tooLow = !!r && r.hasAttribute("data-low");
-    low.hidden = !tooLow; next.hidden = !r || tooLow;
-    return !!r && !tooLow; // free to go on
+    var r = steps[cur].querySelector("input[type=radio]:checked");
+    low.hidden = !(r && r.hasAttribute("data-low")); next.hidden = !r;
+    return !!r; // free to go on
   }
+  // Under ₹50 lakh: still welcome to enquire, after reading the note. The team reviews these.
+  function small() { return !!form.querySelector("input[data-low]:checked"); }
+  function sendLabel() { return small() ? "Send my enquiry" : "Book a private consultation"; }
   function show(n) {
     clearTimeout(moving); cur = n;
     steps.forEach(function (s, i) { s.hidden = i !== n; });
-    failed.hidden = true; $("#back").hidden = !n; refresh();
+    failed.hidden = true; $("#back").hidden = !n; refresh(); if (n === last) { low.hidden = true; send.textContent = sendLabel(); }
     $("#count").textContent = "Step " + (n + 1) + " of " + steps.length; $("#fill").style.width = (n + 1) / steps.length * 100 + "%";
     steps[n].querySelector("h2").focus({ preventScroll: true });
     if ($("#enquire").getBoundingClientRect().top < 0) $("#enquire").scrollIntoView();
@@ -102,7 +107,7 @@
   form.addEventListener("click", function (e) {
     if (e.target.type !== "radio" || !e.detail) return; // arrow keys only select
     clearTimeout(moving);
-    if (refresh()) { var to = cur + 1; moving = setTimeout(function () { show(to); }, 220); }
+    if (refresh() && low.hidden) { var to = cur + 1; moving = setTimeout(function () { show(to); }, 220); }
   });
   next.addEventListener("click", function () { if (refresh()) show(cur + 1); });
   $("#back").addEventListener("click", function () { show(cur - 1); });
@@ -123,14 +128,15 @@
       : Promise.reject(new Error("leadEndpoint is empty in config.js"));
     post.then(function (r) {
       if (!r || !r.ok) throw new Error((r && r.error) || "not saved");
-      sent = true; track("form", leadId);
-      form.hidden = true; $("#done .wa").href = waLink("Hi Hestia, I just booked a consultation. Here are my drawings.");
-      $("#done").hidden = false; $("#done h2").focus({ preventScroll: true }); $("#enquire").scrollIntoView({ block: "nearest" });
+      sent = true; track(small() ? "small_form" : "form", leadId);
+      var done = small() ? "#done-low" : "#done";
+      form.hidden = true; $(done + " .wa").href = waLink(small() ? "Hi Hestia, I just sent an enquiry. Here are my drawings." : "Hi Hestia, I just booked a consultation. Here are my drawings.");
+      $(done).hidden = false; $(done + " h2").focus({ preventScroll: true }); $("#enquire").scrollIntoView({ block: "nearest" });
     }).catch(function (err) {
       if (window.console) console.warn("Enquiry not sent:", err.message);
       failed.querySelector(".wa").href = waLink("Hi Hestia, I'd like to book a private consultation.");
       failed.hidden = false;
-    }).then(function () { clearTimeout(timer); send.disabled = false; send.textContent = "Book a private consultation"; });
+    }).then(function () { clearTimeout(timer); send.disabled = false; send.textContent = sendLabel(); });
   });
 
   /* ---- project stages ---- */
