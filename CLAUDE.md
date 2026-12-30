@@ -280,6 +280,7 @@ Three schemas are injected in `layout.tsx` for every page:
 - Location entities (names, Alibaug/Alibagh spellings, Wikipedia `sameAs`, micro-areas) live in `src/content/locations.ts`; use `placeSchema()` for `areaServed` / `about`.
 - Keyword-to-page map and off-site playbook: `docs/SEO-MUMBAI-ALIBAG.md`. One page per search intent — don't add pages that compete with an owner page.
 - `/alibaug-villa` is a paid landing page and is `noindex, follow` on purpose.
+- `/villa` is the ads landing page: static files in `public/villa`, outside the app shell, `noindex, follow`. It has its own CSP in `middleware.ts`. The lead sheet address and tracking IDs are in `public/villa/config.js`.
 - Articles use `articleSchema()` from `seo.ts` (BlogPosting) with real publish dates.
 
 ### Per-page JSON-LD (via `src/lib/JsonLd.tsx`)

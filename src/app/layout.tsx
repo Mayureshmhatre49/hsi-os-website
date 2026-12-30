@@ -9,6 +9,7 @@ import WhatsAppFloat from '@/components/ui/WhatsAppFloat'
 import ChatBot from '@/components/ui/ChatBot'
 import SkipToContent from '@/components/ui/SkipToContent'
 import WebVitals from '@/components/WebVitals'
+import LeadTracking from '@/components/LeadTracking'
 import { getAlternates } from '@/lib/seo'
 import { META_EVENT_TRACKING_JS } from '@/lib/metaEventTracking'
 import { ALIBAG, MUMBAI, placeSchema } from '@/content/locations'
@@ -324,6 +325,8 @@ const websiteSchema = {
 const ldJson = (obj: unknown) => JSON.stringify(obj).replace(/</g, '\\u003c')
 
 const META_PIXEL_ID = '3369912693196561'
+// Public measurement ID of the "HSIOS - hsios.in" GA4 property; also in public/villa/config.js.
+const GA4_ID = 'G-243ZNN10C2'
 
 // Routes that suppress the site Navbar, Footer, and StickyMobileCTA
 const SHELL_EXEMPT_EXACT    = ['/alibaug-villa', '/enquiry']
@@ -336,7 +339,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const isLanding =
     SHELL_EXEMPT_EXACT.some(r => pathname === r) ||
     SHELL_EXEMPT_PREFIXES.some(p => pathname.startsWith(p))
-  const ga4Id = process.env.NEXT_PUBLIC_GA4_ID
+  const ga4Id = process.env.NEXT_PUBLIC_GA4_ID || GA4_ID
 
   return (
     <html lang="en-IN" className={`${playfair.variable} ${inter.variable}`}>
@@ -434,6 +437,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {!isLanding && <WhatsAppFloat />}
         {!isLanding && <ChatBot />}
         <WebVitals />
+        <LeadTracking />
       </body>
     </html>
   )

@@ -1,5 +1,22 @@
 import { NextRequest, NextResponse } from 'next/server'
 
+const GOOGLE_ADS = 'https://www.google.com https://www.google.co.in https://googleads.g.doubleclick.net https://www.googleadservices.com'
+
+const VILLA_CSP = [
+  "default-src 'self'",
+  `script-src 'self' https://www.googletagmanager.com https://connect.facebook.net ${GOOGLE_ADS}`,
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self'",
+  `img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://www.facebook.com ${GOOGLE_ADS}`,
+  // script.google.com: the lead sheet. The last two are the Meta CAPI Gateway.
+  `connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com https://connect.facebook.net https://c0-6fa785b9720f4f63a070b585fe6b7723.ecs.us-east-2.on.aws https://vwdb33u4tj1q.cloud.run ${GOOGLE_ADS}`,
+  'frame-src https://www.googletagmanager.com https://td.doubleclick.net https://www.facebook.com',
+  "frame-ancestors 'none'",
+  "form-action 'self' https://www.facebook.com",
+  "base-uri 'self'",
+  "object-src 'none'",
+].join('; ')
+
 export function middleware(request: NextRequest) {
   const isProd = process.env.NODE_ENV === 'production'
   const host = request.headers.get('host') ?? ''
@@ -30,6 +47,15 @@ export function middleware(request: NextRequest) {
 
   if (!isHtmlRoute) {
     return NextResponse.next()
+  }
+
+  // The ads landing page is static HTML in public/villa, so its scripts carry no
+  // nonce. It gets its own CSP: same-origin scripts plus the Google/Meta tags.
+  const { pathname } = request.nextUrl
+  if (pathname === '/villa' || pathname.startsWith('/villa/')) {
+    const response = NextResponse.next()
+    response.headers.set('Content-Security-Policy', VILLA_CSP)
+    return response
   }
 
   // Per-request nonce for CSP — Web Crypto API works in Edge Runtime

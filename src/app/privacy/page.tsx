@@ -94,8 +94,9 @@ export default function PrivacyPage() {
           <section>
             <h2 className="font-serif text-xl text-charcoal-800 mb-4">5. Cookies and Analytics</h2>
             <p className="text-sm leading-relaxed">
-              Our website uses cookies and Google Analytics (GA4) to understand how visitors
-              use our site. Analytics data is anonymised and aggregated. You may disable
+              Our website uses cookies, Google Analytics (GA4), Google Ads conversion tracking and
+              the Meta pixel to understand how visitors use our site and which of our ads bring
+              enquiries. Analytics data is anonymised and aggregated. You may disable
               cookies through your browser settings, though some site functionality may be affected.
             </p>
           </section>
@@ -104,7 +105,8 @@ export default function PrivacyPage() {
             <h2 className="font-serif text-xl text-charcoal-800 mb-4">6. Third-Party Services</h2>
             <p className="text-sm leading-relaxed">
               We use the following third-party services which may process your data under
-              their own privacy policies: Google Analytics (analytics), WhatsApp Business (messaging).
+              their own privacy policies: Google Analytics (analytics), Google Ads and Meta (advertising measurement),
+              Google Workspace (storing enquiries), WhatsApp Business (messaging).
               We are not responsible for the privacy practices of these third parties.
             </p>
           </section>

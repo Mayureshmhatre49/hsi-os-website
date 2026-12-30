@@ -92,7 +92,16 @@ const nextConfig: NextConfig = {
             { source: '/:file.:ext(woff|woff2|ttf|otf|eot)', headers: publicAssetCacheHeaders },
           ]
         : []),
+      { source: '/villa/:dir(img|fonts)/:file*', headers: publicAssetCacheHeaders },
+      // Un-hashed files that change when the lead sheet or tracking IDs change
+      { source: '/villa', headers: [{ key: 'Cache-Control', value: 'no-cache' }] },
+      { source: '/villa/:file(app.js|config.js|style.css|index.html)', headers: [{ key: 'Cache-Control', value: 'no-cache' }] },
     ]
+  },
+
+  // Ads landing page: static files in public/villa (see public/villa/config.js).
+  async rewrites() {
+    return [{ source: '/villa', destination: '/villa/index.html' }]
   },
 
   async redirects() {
