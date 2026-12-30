@@ -1,6 +1,6 @@
 // The only file to edit when connecting the page. Leave a value empty to switch that part off.
 window.HESTIA = {
-  leadEndpoint: "",       // Google Apps Script web app URL, ends in /exec (see google-sheet/)
+  leadEndpoint: "https://script.google.com/macros/s/AKfycbwccWx_tK6Vl0JUEbU-h0dL16kNk6MgKlSmEEOEs--DszY-Pc0ibawl0Y4ttxSp2nMJ/exec", // Google Apps Script web app URL, ends in /exec (see google-sheet/)
   ga4Id: "G-243ZNN10C2",  // "HSIOS - hsios.in" property
   googleAdsId: "",        // "AW-123456789"
   googleAdsLabels: { form: "", whatsapp: "", call: "", email: "" }, // conversion labels
