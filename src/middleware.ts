@@ -67,18 +67,18 @@ export function middleware(request: NextRequest) {
    * for browsers without CSP3 support; CSP3-aware browsers ignore it entirely.
    */
   const scriptSrc = isProd
-    ? `'nonce-${nonce}' 'strict-dynamic' https://www.googletagmanager.com https://*.google-analytics.com https://connect.facebook.net`
-    : `'self' 'unsafe-eval' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com https://connect.facebook.net`
+    ? `'nonce-${nonce}' 'strict-dynamic' https://www.googletagmanager.com https://*.google-analytics.com https://connect.facebook.net ${GOOGLE_ADS}`
+    : `'self' 'unsafe-eval' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com https://connect.facebook.net ${GOOGLE_ADS}`
 
   const csp = [
     "default-src 'self'",
     `script-src ${scriptSrc}`,
     "style-src 'self' 'unsafe-inline'",
     "font-src 'self' data:",
-    "img-src 'self' data: blob: https://hestiavillas.in https://www.hsios.in https://www.facebook.com https://i.ytimg.com https://img.youtube.com",
+    `img-src 'self' data: blob: https://hestiavillas.in https://www.hsios.in https://www.facebook.com https://i.ytimg.com https://img.youtube.com ${GOOGLE_ADS}`,
     // Meta Conversions API Gateway endpoints configured for the pixel in Events Manager.
-    "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com https://connect.facebook.net https://c0-6fa785b9720f4f63a070b585fe6b7723.ecs.us-east-2.on.aws https://vwdb33u4tj1q.cloud.run",
-    "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com",
+    `connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com https://connect.facebook.net https://c0-6fa785b9720f4f63a070b585fe6b7723.ecs.us-east-2.on.aws https://vwdb33u4tj1q.cloud.run ${GOOGLE_ADS}`,
+    "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://td.doubleclick.net",
     "frame-ancestors 'none'",
     "form-action 'self'",
     "base-uri 'self'",
